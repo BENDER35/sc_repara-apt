@@ -1,0 +1,18 @@
+# Temporary and generated files
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Release artifacts (built by scripts/build-release.sh)
+dist/
+*.zip
+SHA256SUMS
+
+# Logs
+*.log
+
+# Editor/IDE
+.idea/
+.vscode/
