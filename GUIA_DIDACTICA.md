@@ -1,0 +1,66 @@
+# Guía didáctica: repara apt's 4000
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Objetivo
+
+Aprender a usar `repara-apt.sh` paso a paso, entender qué hace cada opción y saber comprobar el resultado.
+
+## Antes de empezar
+
+Detector y reparador de errores comunes de APT y repositorios de Ubuntu. APT and Ubuntu repository error detector and repairer.
+
+## Paso 1. Preparar el entorno
+
+```bash
+git clone https://github.com/BENDER35/sc_repara-ap.git
+cd sc_repara-ap
+chmod +x repara-apt.sh
+```
+
+## Paso 2. Probar sin efectos
+
+Ejecuta primero el modo de ayuda o simulación (si existe) y lee la salida:
+
+```bash
+./repara-apt.sh --help
+```
+
+## Paso 3. Ejecutar un caso real
+
+```bash
+git clone https://github.com/BENDER35/sc_repara-apt.git
+cd sc_repara-apt
+chmod +x repara-apt.sh
+sudo ./repara-apt.sh --dry-run   # solo diagnóstico
+sudo ./repara-apt.sh             # repara preguntando
+sudo ./repara-apt.sh --yes       # repara sin preguntar
+```
+
+## Paso 4. Verificar
+
+- Revisa los archivos generados y la salida por terminal.
+- Comprueba que no se han modificado archivos inesperados con `git status`.
+- Si algo falla, vuelve a ejecutar con `--help` y revisa los requisitos.
+
+## Ejercicios propuestos
+
+1. Ejecuta el script con cada opción principal y anota la diferencia.
+2. Cambia un parámetro y explica cómo cambia el resultado.
+3. Restaura el estado inicial con `git checkout -- .`.
+
+## Solución de problemas
+
+| Síntoma | Acción |
+|---|---|
+| `Permission denied` | `chmod +x repara-apt.sh` |
+| Falta un módulo de Python | `python3 -m pip install <módulo>` |
+| El espejo no sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosario
+
+- **script**: archivo con instrucciones para automatizar una tarea.
+- **espejo**: copia idéntica del repositorio en otra plataforma.
+- **dry-run**: simulación que no modifica nada.
+
+Para más contexto: Detector y reparador de errores comunes de APT y repositorios de Ubuntu. APT and Ubuntu repository error detector and repairer..

@@ -1,0 +1,55 @@
+# repara apt's 4000
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+Detector y reparador de errores comunes de APT y repositorios de Ubuntu. APT and Ubuntu repository error detector and repairer.
+
+## Main files
+
+- `repara-apt.sh`
+- `scripts/build-release.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/sc_repara-ap.git
+cd sc_repara-ap
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+git clone https://github.com/BENDER35/sc_repara-apt.git
+cd sc_repara-apt
+chmod +x repara-apt.sh
+sudo ./repara-apt.sh --dry-run   # solo diagnóstico
+sudo ./repara-apt.sh             # repara preguntando
+sudo ./repara-apt.sh --yes       # repara sin preguntar
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/sc_repara-ap`
+- GitLab: `grandrodri3/sc_repara-ap`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
