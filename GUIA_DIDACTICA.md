@@ -64,3 +64,9 @@ sudo ./repara-apt.sh --yes       # repara sin preguntar
 - **dry-run**: simulación que no modifica nada.
 
 Para más contexto: Detector y reparador de errores comunes de APT y repositorios de Ubuntu. APT and Ubuntu repository error detector and repairer..
+
+## Apéndice: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaja desde la distro Ubuntu.
+2. Para sincronizar espejos desde PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta el `.ps1` correspondiente en `scripts/`.
+3. Comprueba el resultado con `git status` y con `git ls-remote` en ambas plataformas.
