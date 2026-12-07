@@ -5,7 +5,7 @@ set -euo pipefail
 
 : "${GH_TOKEN:?Define GH_TOKEN (variable CI/CD en GitLab)}"
 
-GITHUB_REPO="${GITHUB_REPO:-BENDER35/sc_rep_apt.git}"
+GITHUB_REPO="${GITHUB_REPO:-BENDER35/sc_repara-apt.git}"
 REMOTE_URL="${MIRROR_URL:-https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPO}}"
 REMOTE_NAME="github-mirror"
 
