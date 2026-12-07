@@ -1,4 +1,9 @@
-# repara apt's 4000
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_rep_apt
+- GitLab: https://gitlab.com/BENDER_5000/sc_rep_apt
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 **Detector y reparador de errores comunes de APT y repositorios de Ubuntu.**
 *APT and Ubuntu repository error detector and repairer.*
